@@ -1,7 +1,7 @@
-`TableRow row= new TableRow(this);`
-        `TableRow.LayoutParams lp = new TableRow.LayoutParams(TableRow.LayoutParams.WRAP_CONTENT);`
-        `checkBox = new CheckBox(this);`
-        `tv = new TextView(this);`
+`TableRow row= new TableRow(this);`<br>
+        `TableRow.LayoutParams lp = new TableRow.LayoutParams(TableRow.LayoutParams.WRAP_CONTENT);`<br>
+        `checkBox = new CheckBox(this);`<br>
+        `tv = new TextView(this);`<br>
         `addBtn = new ImageButton(this);`
         `addBtn.setImageResource(R.drawable.add);`
         `minusBtn = new ImageButton(this);`
