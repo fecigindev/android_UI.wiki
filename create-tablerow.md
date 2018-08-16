@@ -1,17 +1,17 @@
-TableRow row= new TableRow(this);
-        TableRow.LayoutParams lp = new TableRow.LayoutParams(TableRow.LayoutParams.WRAP_CONTENT);
-        row.setLayoutParams(lp);
-        checkBox = new CheckBox(this);
-        tv = new TextView(this);
-        addBtn = new ImageButton(this);
-        addBtn.setImageResource(R.drawable.add);
-        minusBtn = new ImageButton(this);
-        minusBtn.setImageResource(R.drawable.minus);
-        qty = new TextView(this);
-        checkBox.setText("hello");
-        qty.setText("10");
-        row.addView(checkBox);
-        row.addView(minusBtn);
-        row.addView(qty);
-        row.addView(addBtn);
-        ll.addView(row,i);
+TableRow row= new TableRow(this);<br>
+        TableRow.LayoutParams lp = new TableRow.LayoutParams(TableRow.LayoutParams.WRAP_CONTENT);<br>
+        row.setLayoutParams(lp);<br>
+        checkBox = new CheckBox(this);<br>
+        tv = new TextView(this);<br>
+        addBtn = new ImageButton(this);<br>
+        addBtn.setImageResource(R.drawable.add);<br>
+        minusBtn = new ImageButton(this);<br>
+        minusBtn.setImageResource(R.drawable.minus);<br>
+        qty = new TextView(this);<br>
+        checkBox.setText("hello");<br>
+        qty.setText("10");<br>
+        row.addView(checkBox);<br>
+        row.addView(minusBtn);<br>
+        row.addView(qty);<br>
+        row.addView(addBtn);<br>
+        ll.addView(row,i);<br>
